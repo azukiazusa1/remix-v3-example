@@ -1,0 +1,27 @@
+{
+  "name": "remix-v3-example",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch server.ts",
+    "dev:browser": "esbuild app/assets/*.tsx --outbase=app/assets --outdir=public/assets --bundle --minify --splitting --format=esm --entry-names='[dir]/[name]' --chunk-names='chunks/[name]-[hash]' --sourcemap --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remix-run/dom": "^0.0.0-experimental-remix-jam.1",
+    "@remix-run/events": "^0.0.0-experimental-remix-jam.5",
+    "@remix-run/fetch-router": "^0.6.0",
+    "@remix-run/lazy-file": "^3.5.0",
+    "@remix-run/node-fetch-server": "^0.10.0",
+    "playwright": "^1.56.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.8.1",
+    "esbuild": "^0.25.11",
+    "tsx": "^4.20.6"
+  }
+}
